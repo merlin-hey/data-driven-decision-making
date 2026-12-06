@@ -1,12 +1,3 @@
-"""A compact, educational gradient boosting classifier.
-
-The implementation is intentionally self contained.  It supports the API used
-by the practical assignment: logistic/focal losses, validation monitoring,
-target encoding, sampling, quantisation, DART and two feature-importance
-definitions.  The default base learner remains ``DecisionTreeRegressor`` so
-that the first part of the assignment is easy to compare with sklearn.
-"""
-
 from __future__ import annotations
 
 from collections import defaultdict
